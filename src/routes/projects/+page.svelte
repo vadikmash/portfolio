@@ -1,12 +1,10 @@
 <script lang="ts">
-	import type { PageData } from './$types';
-
-	let { data }: { data: PageData } = $props();
+	import { messages } from '#lib/i18n.ts';
 </script>
 
 <svelte:head>
-	<title>Vadzim Mashnitski - Projects</title>
-	<meta name="description" content="Vadzim Mashnitski's Personal Projects" />
+	<title>{$messages.projectsTitle}</title>
+	<meta name="description" content={$messages.projectsDescription} />
 </svelte:head>
 
-<h1 class="mb-2 mt-3 text-4xl font-bold">Personal Projects</h1>
+<h1 class="mb-2 mt-3 text-4xl font-bold">{$messages.projects}</h1>

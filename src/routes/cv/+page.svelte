@@ -1,8 +1,6 @@
 <script lang="ts">
-	import type { PageData } from './$types';
-	import avatarSource from '$lib/images/avatar.jpg';
-
-	let { data }: { data: PageData } = $props();
+	import { messages } from '#lib/i18n.ts';
+	import avatarSource from '#lib/images/avatar.webp';
 
 	const today = new Date();
 	const beginningOfCareer = new Date(2019, 0, 15);
@@ -13,8 +11,8 @@
 </script>
 
 <svelte:head>
-	<title>Vadzim Mashnitski - CV</title>
-	<meta name="description" content="Vadzim Mashnitski's CV" />
+	<title>{$messages.cvTitle}</title>
+	<meta name="description" content={$messages.cvDescription} />
 </svelte:head>
 
 <section
@@ -29,7 +27,7 @@
 			/>
 			<div class="flex flex-col">
 				<h2 class="text-2xl font-bold md:text-3xl">Vadzim Mashnitski</h2>
-				<h3 class="mt-1 pl-1 font-light text-gray-400 md:text-lg">Full-Stack Software Engineer</h3>
+				<h3 class="mt-1 pl-1 font-light text-gray-400 md:text-lg">{$messages.role}</h3>
 			</div>
 		</div>
 	</div>
@@ -44,35 +42,37 @@
 <section class="mt-5 border-b border-gray-200 pb-6">
 	<ul class="flex flex-col gap-3">
 		<li>
-			<strong>Summary:</strong> Professional Full-Stack Software Engineer with more than {yearsOfExperience}
-			years of web & mobile development experience.
+			<strong>{$messages.summary}</strong>
+			{$messages.summaryText(yearsOfExperience)}
 		</li>
-		<li><strong>Years of experience:</strong> {yearsOfExperience}+</li>
-		<li><strong>English:</strong> Advanced (C1)</li>
+		<li><strong>{$messages.experience}</strong> {yearsOfExperience}+</li>
+		<li><strong>{$messages.english}</strong> {$messages.englishLevel}</li>
 	</ul>
 </section>
 
 <section class="mt-5 border-b border-gray-200 pb-6">
-	<h4 class="text-xl font-bold">Technical Skills</h4>
+	<h4 class="text-xl font-bold">{$messages.skills}</h4>
 </section>
 
 <section class="mt-5 border-b border-gray-200 pb-6">
-	<h4 class="text-xl font-bold">Professional experience</h4>
+	<h4 class="text-xl font-bold">{$messages.employment}</h4>
 </section>
 
 <section class="mt-5 flex flex-wrap items-start justify-between gap-y-5">
-	<h4 class="text-xl font-bold">Education</h4>
+	<h4 class="text-xl font-bold">{$messages.education}</h4>
 
 	<ul class="flex flex-col gap-y-3">
 		<li>
-			<strong><a href="https://bsu.by" target="_blank"> Belarusian State University</a></strong>
+			<strong><a href="https://bsu.by" target="_blank"> {$messages.university}</a></strong>
 			(2018 - 2022):<br />
-			Bachelor degree in Applied Informatics (Faculty of Radiophysics and Computer Technologies)
+			{$messages.degree}
 		</li>
 		<li>
 			<strong><a href="https://rs.school/" target="_blank"> The Rolling Scopes School</a></strong>
 			(2019):<br />
-			<a href="https://app.rs.school/certificate/n4la9xpk" target="_blank">Certificate</a>
+			<a href="https://app.rs.school/certificate/n4la9xpk" target="_blank">
+				{$messages.certificate}
+			</a>
 		</li>
 	</ul>
 </section>

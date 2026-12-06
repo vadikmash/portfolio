@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { messages } from '#lib/i18n.ts';
 	import { page } from '$app/state';
 	import NavLink from './components/NavLink.svelte';
-	import avatarSource from '$lib/images/avatar.jpg';
+	import avatarSource from '#lib/images/avatar.webp';
 
-	const isCvPage = $derived(page.url.pathname.includes('/cv'));
+	const isCvPage = $derived(page.route.id === '/cv');
 </script>
 
 <header class="flex w-full justify-center py-6">
@@ -12,15 +12,13 @@
 		<ul class="flex items-center gap-4 md:gap-6">
 			<NavLink
 				label="Vadzim Mashnitski"
-				path={`${base}/`}
+				path="/"
 				isHeader
-				alternativeLabel={isCvPage ? 'Home' : ''}
+				alternativeLabel={isCvPage ? $messages.home : ''}
 				imageSource={avatarSource}
-				imageAlt="avatar"
+				imageAlt={$messages.portraitAlt}
 				hideImage={isCvPage}
 			/>
-			<NavLink label="Projects" path={`${base}/projects`} />
-			<NavLink label="Blog" path={`${base}/blog`} />
 		</ul>
 	</nav>
 </header>

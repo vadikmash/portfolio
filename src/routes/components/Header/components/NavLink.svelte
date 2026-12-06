@@ -1,6 +1,7 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+	import type { RouteId } from '$app/types';
 	import { page } from '$app/state';
-	import { base } from '$app/paths';
 
 	const {
 		label,
@@ -10,18 +11,24 @@
 		imageSource = '',
 		imageAlt = '',
 		hideImage = false
+	}: {
+		label: string;
+		path: RouteId;
+		isHeader?: boolean;
+		alternativeLabel?: string;
+		imageSource?: string;
+		imageAlt?: string;
+		hideImage?: boolean;
 	} = $props();
 
-	const isCurrentPath = $derived(
-		page.url.pathname.slice(1).startsWith(path || '/') || page.url.pathname === path
-	);
+	const isCurrentPath = $derived(page.route.id === path);
 </script>
 
 <li aria-current={isCurrentPath ? 'page' : undefined}>
 	{#if isCurrentPath && isHeader}
 		<h1 class="flex items-center justify-center">
 			{#if imageSource}
-				<a href={path} class={`border-none ${hideImage ? 'w-0' : ''}`}>
+				<a href={resolve(path)} class={`border-none ${hideImage ? 'w-0' : ''}`}>
 					<img
 						src={imageSource}
 						alt={imageAlt}
@@ -29,14 +36,14 @@
 					/>
 				</a>
 			{/if}
-			<a href={path} class="border-none font-bold text-current">
+			<a href={resolve(path)} class="border-none font-bold text-current">
 				{alternativeLabel || label}
 			</a>
 		</h1>
 	{:else}
 		<span class="flex items-center justify-center">
 			{#if imageSource}
-				<a href={path} class={`border-none ${hideImage ? 'w-0' : ''}`}>
+				<a href={resolve(path)} class={`border-none ${hideImage ? 'w-0' : ''}`}>
 					<img
 						src={imageSource}
 						alt={imageAlt}
@@ -44,7 +51,7 @@
 					/>
 				</a>
 			{/if}
-			<a href={path} class={isCurrentPath ? 'border-none font-bold text-current' : ''}>
+			<a href={resolve(path)} class={isCurrentPath ? 'border-none font-bold text-current' : ''}>
 				{alternativeLabel || label}
 			</a>
 		</span>

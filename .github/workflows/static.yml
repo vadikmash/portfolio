@@ -1,66 +1,45 @@
 name: Deploy SvelteKit to GitHub Pages
 
 on:
+  pull_request:
+    branches: ['master']
   push:
     branches: ['master']
 
-concurrency:
-  group: 'pages'
-  cancel-in-progress: false
+permissions:
+  contents: read
 
 jobs:
   build_site:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: pnpm/setup@v3
         with:
-          node-version: '20'
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          version: 10
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Build SvelteKit
-        # enable this if hosting on username.github.io/repo-name
-        # env:
-        # BASE_PATH: '/${{ github.event.repository.name }}'
-        run: |
-          pnpm run build
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-        with:
-          static_site_generator: 'sveltekit'
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+          runtime: node@26
+          cache: true
+          require-lockfile: true
+      - run: pnpm run lint
+      - run: pnpm run check
+      - run: pnpm run build
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name == 'push'
         with:
           path: 'build/'
 
   deploy:
+    if: github.event_name == 'push'
     needs: build_site
     runs-on: ubuntu-latest
-
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - id: deployment
+        uses: actions/deploy-pages@v5

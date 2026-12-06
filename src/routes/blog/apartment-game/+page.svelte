@@ -4,7 +4,10 @@
 	import bed from './media/view-from-bed.webp';
 	import burgundy from './media/burgundy-rug.webp';
 	import olive from './media/olive-rug.webp';
-	import FurniturePicker from './FurniturePicker.svelte';
+	import { asset } from '$app/paths';
+	import pickerPoster from './media/furniture-picker-poster.webp';
+	import walkPoster from './media/apartment-walk-poster.webp';
+	import ArticleDemo from './ArticleDemo.svelte';
 </script>
 
 <svelte:head>
@@ -37,17 +40,39 @@
 		{$story.model}
 	</p>
 
+	<ArticleDemo
+		id="apartment-walk"
+		animation={asset('blog/apartment-game/apartment-walk.gif')}
+		poster={walkPoster}
+		width={720}
+		height={450}
+		alt={$story.walkAlt}
+		caption={$story.walkCaption}
+	/>
+
+	<p>{$story.walkTest}</p>
+
 	<h2 class="mt-8 text-2xl font-bold">{$story.pickerHeading}</h2>
 
 	<p>
 		{$story.preview}
 	</p>
 
-	<FurniturePicker />
+	<ArticleDemo
+		id="furniture-picker"
+		animation={asset('blog/apartment-game/furniture-picker.png')}
+		poster={pickerPoster}
+		width={960}
+		height={600}
+		alt={$story.demoAlt}
+		caption={$story.demoCaption}
+	/>
 
 	<p>
 		{$story.selection}
 	</p>
+
+	<p>{$story.compareLayout}</p>
 
 	<h2 class="mt-8 text-2xl font-bold">{$story.eveningHeading}</h2>
 

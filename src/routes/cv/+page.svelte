@@ -1,8 +1,5 @@
 <script lang="ts">
-	import type { PageData } from './$types';
-	import avatarSource from '$lib/images/avatar.jpg';
-
-	let { data }: { data: PageData } = $props();
+	import avatarSource from '#lib/images/avatar.jpg';
 
 	const today = new Date();
 	const beginningOfCareer = new Date(2019, 0, 15);

@@ -6,7 +6,7 @@
 	let failed = $state(false);
 </script>
 
-<figure>
+<figure id="furniture-picker">
 	<picture>
 		{#if !failed}
 			<source

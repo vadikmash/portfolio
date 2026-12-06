@@ -29,8 +29,6 @@
 		</figcaption>
 	</figure>
 
-	<h2 class="mt-8 text-2xl font-bold">{$story.introHeading}</h2>
-
 	<p>
 		{$story.intro}
 	</p>
@@ -45,11 +43,11 @@
 		{$story.preview}
 	</p>
 
+	<FurniturePicker />
+
 	<p>
 		{$story.selection}
 	</p>
-
-	<FurniturePicker />
 
 	<h2 class="mt-8 text-2xl font-bold">{$story.eveningHeading}</h2>
 
@@ -90,8 +88,6 @@
 			<figcaption class="mt-2 text-sm">{$story.oliveCaption}</figcaption>
 		</figure>
 	</div>
-
-	<h2 class="mt-8 text-2xl font-bold">{$story.conclusionHeading}</h2>
 
 	<p>
 		{$story.conclusion}

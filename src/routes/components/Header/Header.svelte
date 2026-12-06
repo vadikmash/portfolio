@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { messages } from '#lib/i18n.ts';
 	import { page } from '$app/state';
 	import NavLink from './components/NavLink.svelte';
 	import avatarSource from '#lib/images/avatar.webp';
@@ -10,12 +11,12 @@
 	<nav class="flex w-full justify-between">
 		<ul class="flex items-center gap-4 md:gap-6">
 			<NavLink
-				label="Vadzim Mashnitski"
+				label={$messages.displayName}
 				path="/"
 				isHeader
-				alternativeLabel={isCvPage ? 'Home' : ''}
+				alternativeLabel={isCvPage ? $messages.home : ''}
 				imageSource={avatarSource}
-				imageAlt="avatar"
+				imageAlt={$messages.portraitAlt}
 				hideImage={isCvPage}
 			/>
 		</ul>

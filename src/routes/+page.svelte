@@ -1,13 +1,16 @@
+<script lang="ts">
+	import { messages } from '#lib/i18n.ts';
+</script>
+
 <svelte:head>
-	<title>Vadzim Mashnitski - Home</title>
-	<meta name="description" content="Vadzim Mashnitski's Home Page" />
+	<title>{$messages.homeTitle}</title>
+	<meta name="description" content={$messages.homeDescription} />
 </svelte:head>
 
 <section class="mt-3">
 	<section class="flex flex-col gap-x-12 gap-y-6 md:flex-row">
 		<p class="text-3xl md:basis-2/3">
-			A software engineer building quality & impactful products. Web3 enthusiast. Making music,
-			traveling, creating.
+			{$messages.bio}
 		</p>
 
 		<div class="md:basis-1/3">
@@ -28,7 +31,7 @@
 
 		<h2 class="mt-8 text-3xl font-bold">Wanna hire me?</h2>
 		<p class="mt-2 text-xl">
-			<a href="/cv">Check out my CV!</a>
+			<a href={`${base}/cv`}>Check out my CV!</a>
 		</p>
 	</section> -->
 </section>

@@ -15,6 +15,20 @@
 <article lang="en" class="mt-3 pb-8">
 	<h1 class="text-4xl font-bold">{title}</h1>
 
+	<figure>
+		<img
+			src={overview}
+			width="2009"
+			height="1229"
+			alt="A cutaway of the apartment, showing where the workspaces and bed share one room."
+			fetchpriority="high"
+			decoding="async"
+		/>
+		<figcaption class="mt-2 text-sm">
+			The apartment we could walk around before choosing the furniture.
+		</figcaption>
+	</figure>
+
 	<h2 class="mt-8 text-2xl font-bold">Two desks in the room where we unwind</h2>
 
 	<p>
@@ -29,20 +43,6 @@
 		photos and furniture shortlist into a little apartment we could walk around in a browser. We
 		could finally stand in the doorway and look at the same idea.
 	</p>
-
-	<figure>
-		<img
-			src={overview}
-			width="2009"
-			height="1229"
-			alt="A cutaway of the apartment, showing where the workspaces and bed share one room."
-			loading="lazy"
-			decoding="async"
-		/>
-		<figcaption class="mt-2 text-sm">
-			The apartment we could walk around before choosing the furniture.
-		</figcaption>
-	</figure>
 
 	<h2 class="mt-8 text-2xl font-bold">How we tried furniture in place</h2>
 

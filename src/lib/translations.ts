@@ -39,6 +39,7 @@ const en = {
 		'Bachelor degree in Applied Informatics (Faculty of Radiophysics and Computer Technologies)',
 	certificate: 'Certificate',
 	projects: 'Personal Projects',
+	blogTab: 'Blog',
 	blog: 'Personal Blog',
 	portraitAlt: 'Portrait of Vadim Mashnitsky'
 };
@@ -74,6 +75,7 @@ export const translations = {
 		degree: 'Grado en Informática Aplicada, Facultad de Radiofísica y Tecnologías Informáticas',
 		certificate: 'Certificado',
 		projects: 'Proyectos personales',
+		blogTab: 'Blog',
 		blog: 'Blog personal',
 		portraitAlt: 'Retrato de Vadim Mashnitsky'
 	},
@@ -105,6 +107,7 @@ export const translations = {
 		degree: '无线电物理与计算机技术学院，应用信息学学士',
 		certificate: '证书',
 		projects: '个人项目',
+		blogTab: '博客',
 		blog: '个人博客',
 		portraitAlt: 'Vadim Mashnitsky 的肖像'
 	},
@@ -138,6 +141,7 @@ export const translations = {
 			'Бакалавриат по прикладной информатике, факультет радиофизики и компьютерных технологий',
 		certificate: 'Сертификат',
 		projects: 'Личные проекты',
+		blogTab: 'Блог',
 		blog: 'Личный блог',
 		portraitAlt: 'Вадим Машницкий'
 	},
@@ -171,6 +175,7 @@ export const translations = {
 			'Бакалаўрыят па прыкладной інфарматыцы, факультэт радыёфізікі і камп’ютарных тэхналогій',
 		certificate: 'Сертыфікат',
 		projects: 'Асабістыя праекты',
+		blogTab: 'Блог',
 		blog: 'Асабісты блог',
 		portraitAlt: 'Вадзім Машніцкі'
 	},
@@ -204,6 +209,7 @@ export const translations = {
 			'გამოყენებითი ინფორმატიკის ბაკალავრის ხარისხი, რადიოფიზიკისა და კომპიუტერული ტექნოლოგიების ფაკულტეტი',
 		certificate: 'სერტიფიკატი',
 		projects: 'პირადი პროექტები',
+		blogTab: 'ბლოგი',
 		blog: 'პირადი ბლოგი',
 		portraitAlt: 'ვაძიმ მაშნიცკის ფოტო'
 	}

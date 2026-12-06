@@ -19,6 +19,7 @@
 				imageAlt={$messages.portraitAlt}
 				hideImage={isCvPage}
 			/>
+			<NavLink label={$messages.blogTab} path="/blog" />
 		</ul>
 	</nav>
 </header>

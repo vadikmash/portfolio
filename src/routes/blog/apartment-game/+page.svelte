@@ -40,17 +40,17 @@
 		{$story.model}
 	</p>
 
+	<p>{$story.walkTest}</p>
+
 	<ArticleDemo
 		id="apartment-walk"
-		animation={asset('blog/apartment-game/apartment-walk.gif')}
+		animation={asset('blog/apartment-game/main-room-walk.gif')}
 		poster={walkPoster}
 		width={720}
 		height={450}
 		alt={$story.walkAlt}
 		caption={$story.walkCaption}
 	/>
-
-	<p>{$story.walkTest}</p>
 
 	<h2 class="mt-8 text-2xl font-bold">{$story.pickerHeading}</h2>
 

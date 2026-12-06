@@ -20,8 +20,8 @@
 	"bedCaption": "Así se ve la pantalla al girarla hacia la cama.",
 	"burgundyCaption": "La alfombra de color burdeos con rombos.",
 	"oliveCaption": "La alfombra clara con cenefa.",
-	"walkAlt": "Recorrido en primera persona. El jugador avanza por el pasillo, abre la puerta de cristal de la cocina, se acerca al horno y baja la puerta.",
-	"walkCaption": "Al entrar en la cocina podemos ver cuánto sobresale la puerta del horno al abrirla.",
+	"walkAlt": "Caminamos por la alfombra granate entre la cama y los escritorios. Junto a uno de ellos abrimos el sofá cama y vemos cómo una parte se extiende hacia el centro de la habitación.",
+	"walkCaption": "Así queda el paso junto al escritorio con el sofá cama abierto.",
 	"demoAlt": "El cursor recorre la lista de modelos y los dos escritorios cambian a la vez. Al hacer clic en un modelo, la lista se cierra y los escritorios elegidos se quedan en la habitación.",
 	"demoCaption": "Así probamos el mismo modelo en los dos puestos de trabajo.",
 	"walk": "Recorrer el apartamento"

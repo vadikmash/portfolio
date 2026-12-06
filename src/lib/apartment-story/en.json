@@ -20,8 +20,8 @@
 	"bedCaption": "The view from bed with the TV turned towards us.",
 	"burgundyCaption": "The burgundy rug with the diamond pattern.",
 	"oliveCaption": "The pale rug with the patterned border.",
-	"walkAlt": "A first-person walk down the hall. The player opens the glass kitchen door, walks up to the stove and lowers the oven door.",
-	"walkCaption": "On the way into the kitchen, we can see how far the open oven door sticks out.",
+	"walkAlt": "We walk along the burgundy rug between the bed and the desks. Beside one desk, we unfold the sofa and a section slides out into the aisle.",
+	"walkCaption": "Here’s how much room there is to walk past the desk with the sofa unfolded.",
 	"demoAlt": "As the pointer moves down a list of models, both desks change in the room. A click keeps the selected pair and closes the list.",
 	"demoCaption": "Trying the same desk at both workstations.",
 	"walk": "Walk around the apartment"

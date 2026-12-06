@@ -9,7 +9,7 @@
 
 <header class="flex w-full justify-center py-6">
 	<nav class="flex w-full justify-between">
-		<ul class="flex items-center gap-4 md:gap-6">
+		<ul class="flex flex-wrap items-center gap-4 md:gap-6">
 			<NavLink
 				label={$messages.displayName}
 				path="/"
@@ -19,6 +19,8 @@
 				imageAlt={$messages.portraitAlt}
 				hideImage={isCvPage}
 			/>
+			<NavLink label={$messages.projectsTab} path="/projects" />
+			<NavLink label={$messages.blogTab} path="/blog" />
 		</ul>
 	</nav>
 </header>

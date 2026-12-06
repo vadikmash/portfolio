@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+	import overview from '#lib/images/apartment-overview.webp';
 	import { messages } from '#lib/i18n.ts';
 </script>
 
@@ -8,3 +10,15 @@
 </svelte:head>
 
 <h1 class="mb-2 mt-3 text-4xl font-bold">{$messages.projects}</h1>
+
+<article class="mt-6 grid items-start gap-4 sm:grid-cols-[1fr_40%]">
+	<div>
+		<h2 class="text-2xl font-bold">{$messages.apartmentPlanner}</h2>
+		<p class="mt-2">{$messages.apartmentDescription}</p>
+		<p class="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+			<a href="https://vadikmash.github.io/mebel-lina/">{$messages.exploreApartment}</a>
+			<a href={resolve('/blog/apartment-game')} hreflang="en">{$messages.readApartmentStory}</a>
+		</p>
+	</div>
+	<img src={overview} width="2009" height="1229" alt="" />
+</article>

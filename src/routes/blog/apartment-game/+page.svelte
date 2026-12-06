@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { title, description } from './post';
-	import overview from './media/overview.webp';
+	import overview from '#lib/images/apartment-overview.webp';
 	import bed from './media/view-from-bed.webp';
 	import burgundy from './media/burgundy-rug.webp';
 	import olive from './media/olive-rug.webp';

@@ -6,7 +6,14 @@
 
 	const animation = asset('blog/apartment-game/furniture-picker.png');
 	let frame: HTMLImageElement;
-	let playback = $state<'ready' | 'playing' | 'stopped' | 'finished'>('ready');
+	const controlLabels = {
+		ready: 'Play demo',
+		playing: 'Stop demo',
+		stopped: 'Replay demo',
+		finished: 'Replay demo',
+		failed: 'Retry demo'
+	};
+	let playback = $state<keyof typeof controlLabels>('ready');
 	let interactive = $state(false);
 	let timer: ReturnType<typeof setTimeout>;
 	const duration = 9985;
@@ -19,6 +26,13 @@
 	function onFrameLoad() {
 		if (playback === 'playing') {
 			timer = setTimeout(() => (playback = 'finished'), duration);
+		}
+	}
+
+	function onFrameError() {
+		if (playback === 'playing') {
+			clearTimeout(timer);
+			playback = 'failed';
 		}
 	}
 
@@ -52,6 +66,7 @@
 		bind:this={frame}
 		src={playback === 'playing' ? animation : playback === 'finished' ? finalFrame : poster}
 		onload={onFrameLoad}
+		onerror={onFrameError}
 		alt="In the walkthrough, the pointer opens the desk menu, previews another pair in the same room and selects it. The new desks stay in place when the menu closes."
 		width="960"
 		height="600"
@@ -61,16 +76,15 @@
 		dimensions are hidden in the recording.
 		<div>
 			{#if interactive}
+				{#if playback === 'failed'}
+					<p role="status">The demo couldn’t load.</p>
+				{/if}
 				<button
 					class="mt-2 cursor-pointer rounded border px-3 py-1 text-sm"
 					type="button"
 					onclick={() => (playback === 'playing' ? stop() : (playback = 'playing'))}
 				>
-					{playback === 'playing'
-						? 'Stop demo'
-						: playback === 'ready'
-							? 'Play demo'
-							: 'Replay demo'}
+					{controlLabels[playback]}
 				</button>
 			{:else}
 				<a class="text-sm" href={animation} download="furniture-picker.png">

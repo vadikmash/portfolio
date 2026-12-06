@@ -25,7 +25,7 @@
 	const isSection = $derived(path !== '/' && page.route.id?.startsWith(path + '/'));
 </script>
 
-<li aria-current={isCurrentPath ? 'page' : isSection ? 'location' : undefined}>
+<li>
 	{#if isCurrentPath && isHeader}
 		<h1 class="flex items-center justify-center">
 			{#if imageSource}
@@ -37,7 +37,7 @@
 					/>
 				</a>
 			{/if}
-			<a href={resolve(path)} class="border-none font-bold text-current">
+			<a href={resolve(path)} aria-current="page" class="border-none font-bold text-current">
 				{alternativeLabel || label}
 			</a>
 		</h1>
@@ -54,6 +54,7 @@
 			{/if}
 			<a
 				href={resolve(path)}
+				aria-current={isCurrentPath ? 'page' : isSection ? 'location' : undefined}
 				class={isCurrentPath || isSection ? 'border-none font-bold text-current' : ''}
 			>
 				{alternativeLabel || label}

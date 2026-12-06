@@ -17,8 +17,21 @@
 	--color-link: #0066cc;
 	--color-link-border: rgba(0, 102, 204, 0.25);
 	font-family: var(--font-body);
+	color-scheme: light;
 	color: var(--color-text);
 	background: var(--color-bg);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		color-scheme: dark;
+		--color-text: #f0f0f0;
+		--color-bg: #151515;
+		--color-link: #8dbfff;
+		--color-link-border: rgb(141 191 255 / 45%);
+		--color-gray-200: #444;
+		--color-gray-400: #b0b0b0;
+	}
 }
 
 @layer base {
@@ -34,5 +47,10 @@
 
 	a:hover {
 		border-color: var(--color-link);
+	}
+
+	select {
+		color: var(--color-text);
+		background-color: var(--color-bg);
 	}
 }

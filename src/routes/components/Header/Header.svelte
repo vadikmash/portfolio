@@ -18,8 +18,6 @@
 				imageAlt="avatar"
 				hideImage={isCvPage}
 			/>
-			<NavLink label="Projects" path="/projects" />
-			<NavLink label="Blog" path="/blog" />
 		</ul>
 	</nav>
 </header>

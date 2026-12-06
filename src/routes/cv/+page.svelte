@@ -1,5 +1,5 @@
 <script lang="ts">
-	import avatarSource from '#lib/images/avatar.jpg';
+	import avatarSource from '#lib/images/avatar.webp';
 
 	const today = new Date();
 	const beginningOfCareer = new Date(2019, 0, 15);

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import NavLink from './components/NavLink.svelte';
-	import avatarSource from '#lib/images/avatar.jpg';
+	import avatarSource from '#lib/images/avatar.webp';
 
 	const isCvPage = $derived(page.route.id === '/cv');
 </script>

@@ -17,7 +17,7 @@
 	</div>
 
 	<footer class="py-3">
-		<div>© {new Date().getFullYear()} Vadzim Mashnitski</div>
+		<div>© {new Date().getFullYear()} Vadim Mashnitsky</div>
 		<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>
 		<label class="mt-2 flex items-center gap-2">
 			<span>{$messages.language}</span>

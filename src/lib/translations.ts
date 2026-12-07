@@ -44,7 +44,7 @@ const en = {
 	apartmentDescription:
 		'Walk through our apartment in 3D and try different desks, beds and rugs before choosing what to buy.',
 	exploreApartment: 'Explore the apartment',
-	readApartmentStory: 'Read the story (English)',
+	readApartmentStory: 'Read the story',
 	blogTab: 'Blog',
 	blog: 'Personal Blog',
 	portraitAlt: 'Portrait of Vadim Mashnitsky'
@@ -86,7 +86,7 @@ export const translations = {
 		apartmentDescription:
 			'Recorre nuestro apartamento en 3D y prueba distintos escritorios, camas y alfombras antes de decidir qué comprar.',
 		exploreApartment: 'Explorar el apartamento',
-		readApartmentStory: 'Leer la historia (en inglés)',
+		readApartmentStory: 'Leer la historia',
 		blogTab: 'Blog',
 		blog: 'Blog personal',
 		portraitAlt: 'Retrato de Vadim Mashnitsky'
@@ -123,7 +123,7 @@ export const translations = {
 		apartmentPlanner: '交互式公寓规划工具',
 		apartmentDescription: '在三维模型里逛逛我们的公寓，试试不同的书桌、床和地毯，再决定买哪款。',
 		exploreApartment: '探索公寓',
-		readApartmentStory: '阅读项目故事（英文）',
+		readApartmentStory: '阅读项目故事',
 		blogTab: '博客',
 		blog: '个人博客',
 		portraitAlt: 'Vadim Mashnitsky 的肖像'
@@ -163,7 +163,7 @@ export const translations = {
 		apartmentDescription:
 			'Прогуляйтесь по нашей квартире в 3D и примерьте разные столы, кровати и ковры перед покупкой.',
 		exploreApartment: 'Прогуляться по квартире',
-		readApartmentStory: 'Прочитать историю (на английском)',
+		readApartmentStory: 'Прочитать историю',
 		blogTab: 'Блог',
 		blog: 'Личный блог',
 		portraitAlt: 'Вадим Машницкий'
@@ -203,7 +203,7 @@ export const translations = {
 		apartmentDescription:
 			'Прагуляйцеся па нашай кватэры ў 3D і паглядзіце, як у ёй выглядаюць розныя сталы, ложкі і дываны, перш чым вырашыць, што купіць.',
 		exploreApartment: 'Прагуляцца па кватэры',
-		readApartmentStory: 'Прачытаць гісторыю (па-англійску)',
+		readApartmentStory: 'Прачытаць гісторыю',
 		blogTab: 'Блог',
 		blog: 'Асабісты блог',
 		portraitAlt: 'Вадзім Машніцкі'
@@ -243,7 +243,7 @@ export const translations = {
 		apartmentDescription:
 			'გაისეირნეთ ჩვენი ბინის 3D მოდელში და შეძენამდე ნახეთ, როგორ გამოიყურება სხვადასხვა მაგიდა, საწოლი და ხალიჩა.',
 		exploreApartment: 'დაათვალიერეთ ბინა',
-		readApartmentStory: 'წაიკითხეთ სტატია (ინგლისურად)',
+		readApartmentStory: 'წაიკითხეთ სტატია',
 		blogTab: 'ბლოგი',
 		blog: 'პირადი ბლოგი',
 		portraitAlt: 'ვაძიმ მაშნიცკის ფოტო'

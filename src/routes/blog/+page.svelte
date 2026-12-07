@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { title, description } from './apartment-game/post';
+	import { posts } from './posts';
 	import { messages } from '#lib/i18n.ts';
 </script>
 
@@ -11,9 +11,20 @@
 
 <h1 class="mb-2 mt-3 text-4xl font-bold">{$messages.blog}</h1>
 
-<div class="mt-6 max-w-prose" lang="en">
-	<h2 class="text-2xl font-bold">
-		<a href={resolve('/blog/apartment-game')} hreflang="en">{title}</a>
-	</h2>
-	<p class="mt-2">{description}</p>
-</div>
+{#each $posts as post (post.path)}
+	<article class="mt-6 max-w-prose">
+		<h2 class="text-2xl font-bold">
+			<a href={resolve(post.path)}>{post.title}</a>
+		</h2>
+		{#if post.preview}
+			<img
+				class="mt-3"
+				src={post.preview.src}
+				width={post.preview.width}
+				height={post.preview.height}
+				alt=""
+			/>
+		{/if}
+		<p class="mt-2">{post.description}</p>
+	</article>
+{/each}

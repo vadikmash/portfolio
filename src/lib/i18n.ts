@@ -7,6 +7,7 @@ const storageKey = 'portfolio.language';
 const selected = writable<Preference>('auto');
 const active = writable<Language>('en');
 
+export const locale = readonly(active);
 export const preference = readonly(selected);
 export const messages = derived(active, (language) => translations[language]);
 
